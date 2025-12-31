@@ -1,0 +1,51 @@
+# 编译产物
+*.o
+*.out
+bmcu_comm
+bmcu_diagnose
+bmcu_final_solution
+bmcu_final_test
+bmcu_init_test
+bmcu_continuous
+bmcu_debug_motion
+bmcu_motion_fixed
+bmcu_parity_test
+test_raw_send
+test_8e1_mode
+test_a1_commands
+test_real_a1_commands
+test_init_sequence
+test_ams_lite_init
+save_raw_stream
+capture_a1_commands
+capture_raw_realtime
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+.Python
+venv/
+env/
+
+# 数据文件
+*.bin
+*.log
+*.pcap
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 临时文件
+tmp/
+temp/
+*.tmp
